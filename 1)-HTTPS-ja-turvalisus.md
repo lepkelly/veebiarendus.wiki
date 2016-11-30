@@ -15,4 +15,4 @@ https://comodosslstore.com/blog/ssl-certificate-installation-microsoft-iis-8-and
 https://support.microsoft.com/en-us/kb/324069
 
 5.HTTPS pordi suunamine läbi ruuteri
-![Serverstuff](jaanmk.ddns.net/pildid/Serveriasjad.JPG)
+![Serverstuff](https://jaanmk.ddns.net/pildid/Serveriasjad.JPG)
