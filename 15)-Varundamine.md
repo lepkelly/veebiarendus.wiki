@@ -1,1 +1,1 @@
-ctrl+C, ctrl+v - manuaalselt, 2 korda. (1. pärast lehe valmimist, 2. enne lehe sulgemist, ns naljavlikuks)
+ctrl+C, ctrl+v - manuaalselt, 2 korda. (1. pärast lehe valmimist, 2. enne lehe sulgemist, ns naljaviluks)
