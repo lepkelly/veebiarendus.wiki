@@ -1,0 +1,5 @@
+# WordPress-i(WP) kasutamine Windows server-il(WINSERV) koos IIS8-ga.
+Järgnevalt on välja toodud tekkinud ühilduvusprobleemid WordPressi paigaldamisel ja kuidas need on ära parandatud. Sellega seoses tekib ka lugejal üldvaade selle kohta, kuidas WINSERV läbi IIS8-a pakub WP veebilehte ja mida on selle erinevate tehkude tööle saamiseks vaja seadistada ja kuidas.
+# Piltide üleslaadimine
+## Kasutajaõigused
+WP kasutab PHP poolt pakutavat võimalust laadida ülesse meediafaile. IIS8-s on see lahendatud niimoodi, et PHP poolt võetakse see fail vastu, aga WINSERV laadimise ajal paigutab faili c:/windows/temp kausta. Peale laadimist aga kolitakse see vastava WP lehe kataloogi. Failil aga seoses Temp kausta liigutamisega aga tekivad juurde ainult Temp kausta poolt kasutajaõigused kus algsätetes IIS-i poolt kasutatud kasutajaõiguseid ei ole. See tekitab serveri poolt ERRORI, et kasutajaõigused puuduvad ja seda faili ei kuvata. 
