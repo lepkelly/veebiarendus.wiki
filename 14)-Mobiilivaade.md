@@ -1,0 +1,1 @@
+ehk tahab template selle töö ise ära teha
