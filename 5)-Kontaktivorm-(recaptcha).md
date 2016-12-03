@@ -4,6 +4,6 @@ Kontaktivormi lehekülje sisu näeb välja selline:
 
 ![](https://jaanmk.ddns.net/pildid/kontakt.JPG)
 
-Vasakult Contact menüü alt valida Integration. Seal tuleb site key ja secret key sisestada mille saab lingilt [https://www.google.com/recaptcha/intro/comingsoon/index.html](https://www.google.com/recaptcha/intro/comingsoon/index.html)
+Vasakult Contact menüü alt valida Integration. Seal tuleb sisestada site key ja secret key, mille saab lingilt [https://www.google.com/recaptcha/intro/comingsoon/index.html](https://www.google.com/recaptcha/intro/comingsoon/index.html)
 
 Hetkel on probleem selles, et vorm ei saada meili välja..
