@@ -1,0 +1,1 @@
+Esialgu sai proovitud mitmeid erinevaid vastavat pluginit, kuid ükski neist ei kuvanud aega sellisel moel, nagu teeb Calc Read Time. Pärast plugini installimist pani automaatselt igale postitusele lugemisele kuluva aja juurde ning oligi kõik, muud seadistust teha polnud vaja.

@@ -1,1 +1,0 @@
-Mingi jama tootmine
