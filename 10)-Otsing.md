@@ -1,1 +1,1 @@
-Eeee.. see asi on kuidagi isegi olemas, tuleb veel midagi sinna teha/panna?
+Lehel on Wordpressi otsing, mis töötab edukalt leides üles postituste pealkirjad, nende sisud ning e-poes olevad tooted ja nende sisud.
