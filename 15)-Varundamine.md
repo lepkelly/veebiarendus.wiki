@@ -1,1 +1,3 @@
-ctrl+C, ctrl+v - manuaalselt, 2 korda. (1. pärast lehe valmimist, 2. enne lehe sulgemist, ns naljaviluks)
+Tõmmatud plugin nimega UpdraftPlus WordPress Backup Plugin.
+
+***** POOLIK ******
