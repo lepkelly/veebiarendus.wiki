@@ -6,6 +6,15 @@ Igasugused tekkinud probleemid WP ja serveri vahelisel suhtlusel välja toodud [
 ### 3) Postituste lugemise aeg: [SIIN](http://bit.ly/2gTRm4a)
 ### 4) Kommentaarid postitusele: [SIIN](http://bit.ly/2gTM4Wj)
 ### 5) Kontaktivorm: [SIIN](http://bit.ly/2gT5FZ9)
+### 6) Google Analytics: [SIIN](http://bit.ly/2gPJ8tl)
+7) Küljemenüü alamlehtedest
+### 8) Galerii: [SIIN](http://bit.ly/2gCsTlT)
+9) 404, 500
 ### 10) Otsing: [SIIN](http://bit.ly/2fXvEKw)
+11) RSS
+### 12) Saidikaart: [SIIN](http://bit.ly/2gUOvup)
+13) Kohanduvad pildid
+14) Mobiilivaade
+15) Varundamine ***POOLIK***
 ### 16) Faviconid: [SIIN](http://bit.ly/2gZPTYL)
-
+17) A B testimine
