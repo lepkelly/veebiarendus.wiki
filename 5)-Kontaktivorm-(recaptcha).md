@@ -15,3 +15,5 @@ Kasuks tuleb link https://technet.microsoft.com/en-us/library/aa997276(v=exchg.6
 Samuti on Postman SMTP pluginasse väga palju võimekust sisse ehitatud, mistõttu vigade leidmine on sellega lihtsustatud.
 
 ![](https://jaanmk.ddns.net/pildid/Meilinaidis.JPG)
+
+Näidis missugune on kokku saadetav meil Wordpressi kontaktivormist.
