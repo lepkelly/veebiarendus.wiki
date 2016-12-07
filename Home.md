@@ -13,8 +13,8 @@ Igasugused tekkinud probleemid WP ja serveri vahelisel suhtlusel välja toodud [
 ### 10) Otsing: [SIIN](http://bit.ly/2fXvEKw)
 11) RSS
 ### 12) Saidikaart: [SIIN](http://bit.ly/2gUOvup)
-13) Kohanduvad pildid
-14) Mobiilivaade
-15) Varundamine ***POOLIK***
+#13) Kohanduvad pildid
+#14) Mobiilivaade
+#15) Varundamine ***POOLIK***
 ### 16) Faviconid: [SIIN](http://bit.ly/2gZPTYL)
 17) A B testimine
