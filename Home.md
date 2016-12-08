@@ -17,4 +17,4 @@ Igasugused tekkinud probleemid WP ja serveri vahelisel suhtlusel välja toodud [
 ###14) Mobiilivaade: [SIIN](http://bit.ly/2h1K14S)
 ###15) Varundamine: [SIIN](http://bit.ly/2gfTamc)
 ### 16) Faviconid: [SIIN](http://bit.ly/2gZPTYL)
-###17) A B testimine
+###17) A B testimine: [SIIN](http://bit.ly/2h8oTax)
