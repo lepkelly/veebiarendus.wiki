@@ -9,9 +9,9 @@ Igasugused tekkinud probleemid WP ja serveri vahelisel suhtlusel välja toodud [
 ### 6) Google Analytics: [SIIN](http://bit.ly/2gPJ8tl)
 ###7) Küljemenüü alamlehtedest
 ### 8) Galerii: [SIIN](http://bit.ly/2gCsTlT)
-###9) 404, 500 [SIIN](http://bit.ly/2hkL68J)
+###9) 404, 500: [SIIN](http://bit.ly/2hkL68J)
 ### 10) Otsing: [SIIN](http://bit.ly/2fXvEKw)
-###11) RSS
+###11) RSS: [SIIN](http://bit.ly/2gfKCeU)
 ### 12) Saidikaart: [SIIN](http://bit.ly/2gUOvup)
 ###13) Kohanduvad pildid
 ###14) Mobiilivaade
