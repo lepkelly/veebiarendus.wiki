@@ -7,7 +7,7 @@ Igasugused tekkinud probleemid WP ja serveri vahelisel suhtlusel välja toodud [
 ### 4) Kommentaarid postitusele: [SIIN](http://bit.ly/2gTM4Wj)
 ### 5) Kontaktivorm: [SIIN](http://bit.ly/2gT5FZ9)
 ### 6) Google Analytics: [SIIN](http://bit.ly/2gPJ8tl)
-###7) Küljemenüü alamlehtedest
+###7) Küljemenüü alamlehtedest: [SIIN](http://bit.ly/2haDd5a)
 ### 8) Galerii: [SIIN](http://bit.ly/2gCsTlT)
 ###9) 404, 500: [SIIN](http://bit.ly/2hkL68J)
 ### 10) Otsing: [SIIN](http://bit.ly/2fXvEKw)
