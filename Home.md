@@ -14,7 +14,7 @@ Igasugused tekkinud probleemid WP ja serveri vahelisel suhtlusel välja toodud [
 ###11) RSS: [SIIN](http://bit.ly/2gfKCeU)
 ### 12) Saidikaart: [SIIN](http://bit.ly/2gUOvup)
 ###13) Kohanduvad pildid
-###14) Mobiilivaade
+###14) Mobiilivaade: [SIIN](http://bit.ly/2h1K14S)
 ###15) Varundamine: [SIIN](http://bit.ly/2gfTamc)
 ### 16) Faviconid: [SIIN](http://bit.ly/2gZPTYL)
 ###17) A B testimine
