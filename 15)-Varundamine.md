@@ -1,3 +1,1 @@
-Tõmmatud plugin nimega UpdraftPlus WordPress Backup Plugin.
-
-***** POOLIK ******
+Varundamine toimib FTP-ga või on ka võimalus käsitsi teha kogu lehest andmebaasist pluginatest tõmmis. Selle tõmmis saab siis automaatselt saata kas FTP-ga kolmandasse kohta või kohalikku arvutisse salvestada, igaks juhuks. Igal juhul ennem WP uuemale versioonile uuendamist tasub varundamine ära teha. Pahatihti võib kõige ebahuvitavamal ajal leht hakata streikima ja tekitada errori 500, millele on küll lahendust, kuid lihtsam ja kiirem lahendus on WP taastada vanast pildist.
