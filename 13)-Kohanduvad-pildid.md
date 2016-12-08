@@ -1,1 +1,1 @@
-et telos norm pilti näeks
+.
