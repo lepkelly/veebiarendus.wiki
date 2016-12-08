@@ -1,1 +1,1 @@
-Hakkab vist peavalu tekitama
+Mobiilivaates küljemenüü alamlehtedest olemas.
