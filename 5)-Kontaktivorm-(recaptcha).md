@@ -6,6 +6,8 @@ Kontaktivormi lehekülje sisu näeb välja selline:
 
 Vasakult Contact menüü alt valida Integration. Seal tuleb sisestada site key ja secret key, mille saab lingilt [https://www.google.com/recaptcha/intro/comingsoon/index.html](https://www.google.com/recaptcha/intro/comingsoon/index.html)
 
+Siin tekkis probleeme meili saatmisega..
+
 Serveripoolselt oli tõrkeid SMTP realy serveriga. Nimelt tahab wordpress saata meili läbi php funktsiooni, kuid iis-iga koostööks miskit edukalt töötavat ei leidnud. Praegune eeldus on see, et autentimisel käib päring väljapoole serverit ja tagasitulekul võrgust väljaspoolt enam ei loeta sõnumit autendituks. 
 
 Sererisiseselt ja @jaanmk.ddns.net aadressidelt liikuvad mailid töötavad. Selleks sai seadistatud serverile peale IIS versioon 6 ja temale omakorda SMTP server. Lisamärkusena tasub mainimist, et SMTP server propertiesi alt saab logging faili täiustada läbi adnavced tab-i. 
